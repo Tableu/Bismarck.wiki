@@ -1,0 +1,28 @@
+# High Level Design
+This section gives an overview of the high level design and goals of the game. Loosely based around the process described [here](https://www.youtube.com/watch?v=2aIlRDamNT4).
+
+## Design Pillars
+_These are the core features that define the game **(3-5)**_
+
+- Tactical space ship combat system
+- Detailed ship customization and upgrading
+- Meaningful and interesting exploration
+
+## Game Loop
+_The process that the user repeats throughout the game_
+
+1. Explore to find resources and enemies
+2. Fight enemies to gain rare resources and technologies
+3. Upgrade your ship to expand its capabilities 
+
+## Magic Moments
+`These will likely change during the development process`
+
+_Specific moments that excite players_
+
+
+
+## Feature set
+`These will likely change during the development process`
+
+_A more detailed list of game systems and what matters most in each feature_
