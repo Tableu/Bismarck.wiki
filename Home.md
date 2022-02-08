@@ -19,6 +19,9 @@ _The process that the user repeats throughout the game_
 `These will likely change during the development process`
 
 _Specific moments that excite players_
+- Placing modules to get optimal combination of modifiers/abilities
+- Disabling a key ship in an enemy fleet to win a battle
+
 
 
 
