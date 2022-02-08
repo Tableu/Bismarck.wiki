@@ -1,4 +1,3 @@
-# High Level Design
 This section gives an overview of the high level design and goals of the game. Loosely based around the process described [here](https://www.youtube.com/watch?v=2aIlRDamNT4).
 
 ## Design Pillars
@@ -29,3 +28,15 @@ _Specific moments that excite players_
 `These will likely change during the development process`
 
 _A more detailed list of game systems and what matters most in each feature_
+
+## Concept/Reference Art
+`Some rough ideas of what the game might look like`
+_Design options_
+- One big control panel that takes up most of the screen that the player can customize
+- Several small fixed panels
+- Ship CIC/interior where player can walk around and activate different consoles to get different views/screens. Could be top down or side on.
+
+_Challenges_
+- How to make the main view functional without looking like a boring map
+- How to show ship background without 
+
