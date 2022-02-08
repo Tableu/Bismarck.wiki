@@ -31,6 +31,7 @@ _A more detailed list of game systems and what matters most in each feature_
 
 ## Concept/Reference Art
 `Some rough ideas of what the game might look like`
+
 _Design options_
 - One big control panel that takes up most of the screen that the player can customize
 - Several small fixed panels
