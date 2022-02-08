@@ -43,3 +43,5 @@ _Challenges_
 
 `Main Combat View`
 ![](https://user-images.githubusercontent.com/14899798/152662209-78ed4926-2873-49fa-9bbe-03276a1881b4.png)
+'Spaceship Interior'
+![](https://keep.google.com/u/0/media/v2/1X9GcdsDqbx7Yckl9T5dY2NR_hazkwoA7OV6HtcNRV5FwwND3rll1MW-nCwqxzA/1KgnDdAEzxHYmJ_exTipwnuxU5COn4iZ4Z0RHr73q2BIMHFm3wqS3sbzw-9u4hGo?accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Cimage%2Fwebp%2Caudio%2Faac&sz=1217)
