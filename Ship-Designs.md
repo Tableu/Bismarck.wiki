@@ -11,3 +11,13 @@ Reference Images
 Reference Images
 ![](https://i.pinimg.com/originals/51/7d/b7/517db713894a417c0f27b056dcf659e4.jpg)
 ![](https://i.pinimg.com/originals/58/c2/eb/58c2ebb2127bd59cc6a7c137b2d97859.jpg)
+### Space Dragons
+- Space dragons go through different stages: child, adolescent, adult. Dragons start as children and can be advanced to the next stage after a certain number of battles. Each stage unlocks new options and makes them more powerful.
+- Child dragon:
+- Adolescent dragon:
+- Adult dragon:
+Reference Images:
+Adult dragon
+![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/AurelionSol_0.jpg)
+![](https://static1.thegamerimages.com/wordpress/wp-content/uploads/2021/03/Stellaris-Cover-via-Paradox.jpg)
+![](https://static3.cbrimages.com/wordpress/wp-content/uploads/2021/11/Stellaris-Aquatics-Dragon-Origin-4.jpg?q=50&fit=crop&w=960&h=500&dpr=1.5)
