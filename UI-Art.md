@@ -1,5 +1,6 @@
 ### Window 
 - generic UI Window
+![](https://files.muzli.space/a4fea867dd9fd34a2c583170a2e6a8f4.jpeg)
 
 ### Close button 
 - button for closing a UI window, could be a X shape
