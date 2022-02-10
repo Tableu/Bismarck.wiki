@@ -12,6 +12,8 @@
 ### Subsystem icons 
 - Square icons (same size) to represent different subsystems: weapons, engine, hull, etc
 
+![](https://i.pinimg.com/originals/3a/1f/24/3a1f2432c148a31fa565b8e84364f00d.jpg)
+
 ### Buttons for icons 
 - Colored buttons to place icons in
 
