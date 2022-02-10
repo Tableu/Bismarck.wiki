@@ -15,5 +15,7 @@
 
 ![](https://i.pinimg.com/originals/3a/1f/24/3a1f2432c148a31fa565b8e84364f00d.jpg)
 
-### Toolbar Window 
-- Window to hold multiple rectangular items
+### Toolbar Item
+- Rectangular item to place in a window
+
+![](https://cdn.discordapp.com/attachments/664000804507746325/941193114415169586/Screenshot_2022-02-09_204318.png)
