@@ -7,6 +7,8 @@
 ### Close button 
 - button for closing a UI window, could be a X shape
 
+![](http://pixelartmaker-data-78746291193.nyc3.digitaloceanspaces.com/image/c528c0230281065.png)
+
 ### Subsystem icons 
 - Square icons (same size) to represent different subsystems: weapons, engine, hull, etc
 
