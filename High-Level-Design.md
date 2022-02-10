@@ -43,3 +43,6 @@ _Challenges_
 
 `Main Combat View`
 ![](https://user-images.githubusercontent.com/14899798/152662209-78ed4926-2873-49fa-9bbe-03276a1881b4.png)
+
+'Spaceship interior (exact layout & style will differ), the player can walk around and sit in different seats to activate different views. Ex. combat & ship modification.'
+![](https://www.worldanvil.com/uploads/images/9e10684d919d47be10886bbc48f297e1.PNG)
