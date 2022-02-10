@@ -10,12 +10,10 @@
 ![](http://pixelartmaker-data-78746291193.nyc3.digitaloceanspaces.com/image/c528c0230281065.png)
 
 ### Subsystem icons 
-- Square icons (same size) to represent different subsystems: weapons, engine, hull, etc
+- icons (all same size) to represent different subsystems: weapons, engine, hull, etc
+- icon holder: polygon shaped outline to place icons in
 
 ![](https://i.pinimg.com/originals/3a/1f/24/3a1f2432c148a31fa565b8e84364f00d.jpg)
-
-### Buttons for icons 
-- Colored buttons to place icons in
 
 ### Toolbar Window 
 - Window to hold multiple rectangular items
