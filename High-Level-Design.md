@@ -39,7 +39,7 @@ _Design options_
 
 _Challenges_
 - How to make the main view functional without looking like a boring map
-- How to show ship background without 
+- How to show ship background without making the UI difficult to use
 
 `Main Combat View`
 ![](https://user-images.githubusercontent.com/14899798/152662209-78ed4926-2873-49fa-9bbe-03276a1881b4.png)
