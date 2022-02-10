@@ -19,3 +19,9 @@
 - Rectangular container to place in a window
 
 ![](https://cdn.discordapp.com/attachments/664000804507746325/941193114415169586/Screenshot_2022-02-09_204318.png)
+
+### Healthbar
+- Rectangular bar to display health
+- Doesn't need numbers or icons. A simple fillable bar is good
+
+![](https://i.pinimg.com/originals/ec/63/89/ec63890cc41a889655c04a09f2683d1c.png)
