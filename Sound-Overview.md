@@ -1,0 +1,3 @@
+- Can also be split into battle and exploration/environment.
+- Battle: weapons firing, ship/projectile explosions, etc…
+- Exploration/environment: space ambience, idle ship sounds, lightspeed jumps, etc..
