@@ -1,5 +1,7 @@
 ### Window 
 - generic UI Window
+- Solid outline with transparent inside/fill
+
 ![](https://files.muzli.space/a4fea867dd9fd34a2c583170a2e6a8f4.jpeg)
 
 ### Close button 
