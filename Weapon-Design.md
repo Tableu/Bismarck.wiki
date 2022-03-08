@@ -6,3 +6,4 @@
 - Utility: Projectiles could have unique special effects beyond damaging enemy ships/subsystems. I.e. lowering fire rate on a weapon or revealing extra info on enemy subsystems
 
 ### Weapon Ideas
+Railgun
