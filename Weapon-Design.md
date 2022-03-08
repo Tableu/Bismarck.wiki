@@ -5,8 +5,10 @@
 - Accuracy (Subsystem/Hull): High accuracy is important for timing ship destruction/disabling enemy subsystems. During critical moments high accuracy becomes more valuable, i.e. disabling an enemies engine so the player can focus damage on another enemy
 - Utility: Projectiles could have unique special effects beyond damaging enemy ships/subsystems. I.e. lowering fire rate on a weapon or revealing extra info on enemy subsystems
 
-## Weapon Ideas
+## Weapon Classes
 ### Railgun
 High accuracy and high speed. Good at disabling subsystems but has a low fire rate and moderate damage.
 ### Missile
 High Damage/Utility. Applies modifiers to enemy ships/subsystems. Speed, fire rate and accuracy vary depending on the modifier
+### Lasers
+High Fire Rate. Other stats are low to moderate.
