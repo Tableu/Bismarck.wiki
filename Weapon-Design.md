@@ -12,3 +12,5 @@ High accuracy and high speed. Good at disabling subsystems but has a low fire ra
 High Damage/Utility. Applies modifiers to enemy ships/subsystems. Speed, fire rate and accuracy vary depending on the modifier
 ### Lasers
 High Fire Rate. Other stats are low to moderate.
+### Fighters/Drones
+High accuracy and damage. Low speed/fire rate. Can return to ship
