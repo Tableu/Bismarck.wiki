@@ -10,8 +10,8 @@
 ### Railgun
 High accuracy and high speed. Good at disabling subsystems but has a low fire rate and moderate damage.
 ### Missile
-High Damage/Utility. Applies modifiers to enemy ships/subsystems. Speed, fire rate and accuracy vary depending on the modifier
+High Damage/Utility and Range. Applies modifiers to enemy ships/subsystems. Speed, fire rate and accuracy vary depending on the modifier
 ### Lasers
 High Fire Rate. Other stats are low to moderate.
 ### Fighters/Drones
-High accuracy and damage. Low speed. High fire rate but has a hard limit of how many fighters/drones can be deployed at once. Can return to ship.
+High accuracy, damage and range. Low speed. High fire rate but has a hard limit of how many fighters/drones can be deployed at once. Can return to ship.
