@@ -3,6 +3,7 @@
 - Damage (Subsystem/Hull)
 - Fire Rate/Cooldown: How often a weapon can fire, a faster fire rate is beneficial since the player can alternate between several ships/subsystems if they choose.
 - Accuracy (Subsystem/Hull): High accuracy is important for timing ship destruction/disabling enemy subsystems. During critical moments high accuracy becomes more valuable, i.e. disabling an enemies engine so the player can focus damage on another enemy
+- Range: Every weapon has a max effective range. I.e. missiles can go farther than railguns or lasers.
 - Utility: Projectiles could have unique special effects beyond damaging enemy ships/subsystems. I.e. lowering fire rate on a weapon or revealing extra info on enemy subsystems
 
 ## Weapon Classes
